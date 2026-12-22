@@ -38,6 +38,12 @@ Tags: writing, support, evidence, formal complaint
 
 Lead with the issue and one escalation request. Keep the inventory and chronology short, match cost terms before comparing and finish with numbered remedies and a written reply request. See [formal escalation](docs/FORMAL_ESCALATION.md), [fictional examples](docs/examples/FORMAL_ESCALATION_EXAMPLES.md) and [agent skill](skills/Formal_Escalation/SKILL.md).
 
+## Client Advocacy and Strategic Alignment
+
+Tags: writing, client advocacy, formal complaint, evidence, remedies, exhibits
+
+Present the strongest factually supported case for the client. Put official clickable evidence before secondary commentary, make the requested remedy specific, and keep speculative opposition arguments in a separate private assessment. Preserve material conditions and required disclosures. Verify full exhibit highlights, financial arithmetic and links. See [the standard](docs/CLIENT_ADVOCACY.md) and [fictional checks](docs/CLIENT_ADVOCACY_CHECKS.md).
+
 ## Email Delivery Failure
 
 Tags: email, evidence, delivery status

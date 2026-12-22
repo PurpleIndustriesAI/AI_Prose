@@ -13,6 +13,7 @@ AI Prose provides writing rules for chat replies, release notes, documentation, 
 7. [Formal escalation](docs/FORMAL_ESCALATION.md)
 8. [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 9. [Partner outreach email](docs/PARTNER_OUTREACH.md)
+10. [Client advocacy and strategic alignment](docs/CLIENT_ADVOCACY.md)
 
 ## Quick start
 
@@ -99,6 +100,7 @@ For failed email delivery, [check the exact per recipient receipt](docs/SMTP_BOU
 | [AGENTS.md](AGENTS.md) | Copy the writing rules into an agent or project |
 | [INDEX.md](INDEX.md) and [HTML index](INDEX.html) | Find rules by topic or tag |
 | [Formal escalation pattern](docs/FORMAL_ESCALATION.md) | Draft one private escalation with specific remedies and evidence |
+| [Client advocacy standard](docs/CLIENT_ADVOCACY.md) | Build a factual client case and keep speculative risk analysis in a separate private review |
 | [MINDMAP.md](MINDMAP.md) | See how writing, evidence, and product rules fit together |
 | [WIKI.md](WIKI.md) | Import portable Markdown entries into a knowledge base such as WeKnora |
 | [Delivery failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) | Review a size rejection without guessing recipient status or retrying |

@@ -31,3 +31,7 @@ Use [the partner outreach guide](docs/PARTNER_OUTREACH.md). Record one intended 
 Follow [the agent skill](skills/Formal_Escalation/SKILL.md) and the [formal review checklist](docs/FORMAL_ESCALATION_CHECKS.md). Prepare one private draft, keep documented effort separate from estimates, match cost periods and eligibility before comparison, and request a concrete written resolution.
 
 For a rejected delivery, use the [readback fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md). Do not infer CC results or act on a draft.
+
+## Client advocacy drafts
+
+Use [the client advocacy standard](docs/CLIENT_ADVOCACY.md) and [the fictional review checklist](docs/CLIENT_ADVOCACY_CHECKS.md). Align the outgoing draft to the client’s stated goal and lead with official clickable evidence. Preserve applicable conditions and required disclosures. Put unasked speculative objections in a separate private note, never in a shared source, draft or exhibit. Label each amount as verified, advertised, estimated or requested; reconcile timing and avoid double counting. Inspect whole highlights and rendered links. Use the direct [status rule](AGENTS.md#status-without-repetitive-disclaimers) for uncertainty. Draft for review only.

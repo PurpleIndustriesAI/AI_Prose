@@ -30,4 +30,10 @@
    2. Explain one shared benefit
    3. Ask one question and respect consent
 
+7. [Client advocacy and strategic alignment](docs/CLIENT_ADVOCACY.md)
+   1. Lead with the strongest verified evidence and an exact request
+   2. Preserve material terms and required disclosures
+   3. Keep speculative analysis in a separate private review
+   4. Reconcile financial amounts and inspect [the full exhibit and links](docs/CLIENT_ADVOCACY_CHECKS.md)
+
 [Rule details](AGENTS.md) · [Index](INDEX.md)

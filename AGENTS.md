@@ -32,6 +32,10 @@ Use [the partner outreach guide](docs/PARTNER_OUTREACH.md) to draft one message 
 
 Use [the formal escalation pattern](docs/FORMAL_ESCALATION.md) for one private draft grounded in observed facts and supported records. Preserve like for like cost terms and ask for a specific written resolution. Do not infer intent, repeat the same history, or attach or send anything from a draft.
 
+## Client advocacy and strategic alignment
+
+For an outgoing dispute, complaint, escalation, or negotiation, use [the client advocacy standard](docs/CLIENT_ADVOCACY.md). Present the strongest accurate case for the client's stated objective. Put official clickable evidence first, keep requested remedies separate from advertised benefits, and keep speculative counterarguments in a separate private review. Preserve any material fact, qualifying term, or required disclosure. Verify exhibit completeness, numbers, links and rendering before handing over the draft.
+
 ## Analyze only
 
 Place a plain count and type such as “1 video.” on its own line when useful. Put the description in the chat message without the labels “Media:” or “Description:”. Use readable sections for longer analyses. If a response needs more than one message, keep the description in the chat where supported. Send a text file as a separate requested deliverable, never as a silent substitute for the chat description.

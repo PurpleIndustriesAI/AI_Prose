@@ -8,6 +8,7 @@
 | Confidence and verification | evidence, sources, deployment | [Evidence](AGENTS.md#evidence) |
 | Analyze chat output | analyze, media count, inline description | [Analyze only](AGENTS.md#analyze-only) |
 | Formal escalation | private drafts, itemized remedies, evidence | [Writing pattern](docs/FORMAL_ESCALATION.md) · [Checklist](docs/FORMAL_ESCALATION_CHECKS.md) |
+| Client advocacy and strategic alignment | advocacy, disputes, evidence, remedies, exhibits | [Standard](docs/CLIENT_ADVOCACY.md) · [Review checklist](docs/CLIENT_ADVOCACY_CHECKS.md) |
 | Email size rejection | delivery, evidence, recipient status | [Neutral failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) |
 | Partner outreach | writing, email, permission, plain language | [Writing guide](docs/PARTNER_OUTREACH.md) |
 | Review steps | quality, Qwen 4 35B | [Model guide](QWEN4_IMPLEMENTATION.md) |
