@@ -10,6 +10,8 @@ AI Prose provides writing rules for chat replies, release notes, documentation, 
 4. [Verification checklist](#verification-checklist)
 5. [Directory guide](#directory-guide)
 6. [Security and contributions](#security-and-contributions)
+7. [Formal escalation](docs/FORMAL_ESCALATION.md)
+8. [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 
 ## Quick start
 
@@ -87,14 +89,18 @@ Keep the count and description in chat. Use headings for longer reviews. If the 
 6. If this is Analyze, is the description inline without the legacy labels?
 7. Do links open, and does the final rendering preserve the structure?
 
+For failed email delivery, [check the exact per recipient receipt](docs/SMTP_BOUNCE_SIZE_REVIEW.md) and keep any changed draft for separate approval.
+
 ## Directory guide
 
 | File | Use it to |
 | :--- | :--- |
 | [AGENTS.md](AGENTS.md) | Copy the writing rules into an agent or project |
-| [INDEX.md](INDEX.md) | Find rules by topic or tag |
+| [INDEX.md](INDEX.md) and [HTML index](INDEX.html) | Find rules by topic or tag |
+| [Formal escalation pattern](docs/FORMAL_ESCALATION.md) | Draft one private escalation with specific remedies and evidence |
 | [MINDMAP.md](MINDMAP.md) | See how writing, evidence, and product rules fit together |
 | [WIKI.md](WIKI.md) | Import portable Markdown entries into a knowledge base such as WeKnora |
+| [Delivery failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) | Review a size rejection without guessing recipient status or retrying |
 | [QWEN4_IMPLEMENTATION.md](QWEN4_IMPLEMENTATION.md) | Apply and maintain the rules with Qwen 4 35B |
 
 ## Security and contributions

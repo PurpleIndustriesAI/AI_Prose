@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "docs/FORMAL_ESCALATION.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "checks",
+      "type": "file",
+      "file": "docs/FORMAL_ESCALATION_CHECKS.md",
+      "x": 420,
+      "y": 0,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "examples",
+      "type": "file",
+      "file": "docs/examples/FORMAL_ESCALATION_EXAMPLES.md",
+      "x": 0,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "skill",
+      "type": "file",
+      "file": "skills/Formal_Escalation/SKILL.md",
+      "x": 420,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "delivery",
+      "type": "file",
+      "file": "docs/SMTP_BOUNCE_SIZE_REVIEW.md",
+      "x": 840,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    }
+  ],
+  "edges": [
+    {
+      "id": "path_checks",
+      "fromNode": "guide",
+      "toNode": "checks"
+    },
+    {
+      "id": "path_examples",
+      "fromNode": "guide",
+      "toNode": "examples"
+    },
+    {
+      "id": "path_skill",
+      "fromNode": "guide",
+      "toNode": "skill"
+    },
+    {
+      "id": "path_delivery",
+      "fromNode": "checks",
+      "toNode": "delivery"
+    }
+  ]
+}

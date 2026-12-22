@@ -17,4 +17,12 @@
    2. Keep descriptions in chat by default
    3. Use headings to make longer analysis easy to scan
 
+5. [Formal escalation](docs/FORMAL_ESCALATION.md)
+   1. Name the issue and requested escalation
+   2. Separate records, observations, time estimates and cost conditions
+   3. Ask for numbered remedies and written resolution
+   4. Verify [fictional examples and final checks](docs/FORMAL_ESCALATION_CHECKS.md)
+
+   5. [Review failed delivery separately](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
+
 [Rule details](AGENTS.md) · [Index](INDEX.md)

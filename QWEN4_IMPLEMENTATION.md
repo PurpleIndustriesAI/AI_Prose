@@ -21,3 +21,9 @@
 | An installer is in development with package tests pending | Installer development is underway. Package tests are pending. |
 | A safety instruction forbids connecting an unverified device | Keep the explicit prohibition |
 | Analyze has one short video description | Use “1 video.” on its own line, then the description in chat |
+
+## Formal escalation drafts
+
+Follow [the agent skill](skills/Formal_Escalation/SKILL.md) and the [formal review checklist](docs/FORMAL_ESCALATION_CHECKS.md). Prepare one private draft, keep documented effort separate from estimates, match cost periods and eligibility before comparison, and request a concrete written resolution.
+
+For a rejected delivery, use the [readback fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md). Do not infer CC results or act on a draft.

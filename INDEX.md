@@ -7,6 +7,8 @@
 | Dash and hyphen preference | punctuation, graphics, identifiers | [Punctuation and graphics](AGENTS.md#punctuation-and-graphics) |
 | Confidence and verification | evidence, sources, deployment | [Evidence](AGENTS.md#evidence) |
 | Analyze chat output | analyze, media count, inline description | [Analyze only](AGENTS.md#analyze-only) |
+| Formal escalation | private drafts, itemized remedies, evidence | [Writing pattern](docs/FORMAL_ESCALATION.md) · [Checklist](docs/FORMAL_ESCALATION_CHECKS.md) |
+| Email size rejection | delivery, evidence, recipient status | [Neutral failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) |
 | Review steps | quality, Qwen 4 35B | [Model guide](QWEN4_IMPLEMENTATION.md) |
 
-[Start](README.md) · [Mind map](MINDMAP.md) · [Portable wiki](WIKI.md)
+[Start](README.md) · [HTML index](INDEX.html) · [Mind map](MINDMAP.md) · [Portable wiki](WIKI.md)

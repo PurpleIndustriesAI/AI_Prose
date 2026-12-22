@@ -32,6 +32,18 @@ Tags: analyze, formatting, descriptions
 
 Give the media count and type when useful and put the description inline without the legacy prefixes. Deliver any expressly requested text file separately from the description.
 
+## Formal Escalation
+
+Tags: writing, support, evidence, formal complaint
+
+Lead with the issue and one escalation request. Keep the inventory and chronology short, match cost terms before comparing and finish with numbered remedies and a written reply request. See [formal escalation](docs/FORMAL_ESCALATION.md), [fictional examples](docs/examples/FORMAL_ESCALATION_EXAMPLES.md) and [agent skill](skills/Formal_Escalation/SKILL.md).
+
+## Email Delivery Failure
+
+Tags: email, evidence, delivery status
+
+Review failure per recipient. Require an explicit transport diagnostic before classifying the reason as message size. Do not assume others received the message or retry without a separately reviewed draft. See [message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md).
+
 ## Related Rules
 
 [Agent rules](AGENTS.md) · [Topic index](INDEX.md) · [Mind map](MINDMAP.md) · [Qwen 4 35B guide](QWEN4_IMPLEMENTATION.md)
