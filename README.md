@@ -12,6 +12,7 @@ AI Prose provides writing rules for chat replies, release notes, documentation, 
 6. [Security and contributions](#security-and-contributions)
 7. [Formal escalation](docs/FORMAL_ESCALATION.md)
 8. [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
+9. [Partner outreach email](docs/PARTNER_OUTREACH.md)
 
 ## Quick start
 
@@ -101,6 +102,7 @@ For failed email delivery, [check the exact per recipient receipt](docs/SMTP_BOU
 | [MINDMAP.md](MINDMAP.md) | See how writing, evidence, and product rules fit together |
 | [WIKI.md](WIKI.md) | Import portable Markdown entries into a knowledge base such as WeKnora |
 | [Delivery failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) | Review a size rejection without guessing recipient status or retrying |
+| [Partner outreach email](docs/PARTNER_OUTREACH.md) | Draft one relevant message to a complementary provider |
 | [QWEN4_IMPLEMENTATION.md](QWEN4_IMPLEMENTATION.md) | Apply and maintain the rules with Qwen 4 35B |
 
 ## Security and contributions

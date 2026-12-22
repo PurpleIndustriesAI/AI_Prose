@@ -44,6 +44,12 @@ Tags: email, evidence, delivery status
 
 Review failure per recipient. Require an explicit transport diagnostic before classifying the reason as message size. Do not assume others received the message or retry without a separately reviewed draft. See [message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md).
 
+## Partner Outreach
+
+Tags: writing, email, partner outreach, permission, plain language
+
+Find a complementary provider who meets customers just before they need your service. Verify one relevant detail, state one shared benefit, and ask one question in [a plain email draft](docs/PARTNER_OUTREACH.md). Never request a customer list. For a complaint, keep the formal escalation workflow.
+
 ## Related Rules
 
 [Agent rules](AGENTS.md) · [Topic index](INDEX.md) · [Mind map](MINDMAP.md) · [Qwen 4 35B guide](QWEN4_IMPLEMENTATION.md)

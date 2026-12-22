@@ -25,4 +25,9 @@
 
    5. [Review failed delivery separately](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 
+6. [Partner outreach](docs/PARTNER_OUTREACH.md)
+   1. Find one real point of overlap
+   2. Explain one shared benefit
+   3. Ask one question and respect consent
+
 [Rule details](AGENTS.md) · [Index](INDEX.md)

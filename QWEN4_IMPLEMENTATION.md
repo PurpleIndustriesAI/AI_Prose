@@ -22,6 +22,10 @@
 | A safety instruction forbids connecting an unverified device | Keep the explicit prohibition |
 | Analyze has one short video description | Use “1 video.” on its own line, then the description in chat |
 
+## Partner outreach drafts
+
+Use [the partner outreach guide](docs/PARTNER_OUTREACH.md). Record one intended recipient role, one verified overlap, one shared benefit, and one question. If the role or overlap is uncertain, show what needs confirmation without inventing it. Draft one message in plain words. Hold any request to collect lists, send in bulk, or share customer contact details without permission. Apply the usual recipient and draft review before sending.
+
 ## Formal escalation drafts
 
 Follow [the agent skill](skills/Formal_Escalation/SKILL.md) and the [formal review checklist](docs/FORMAL_ESCALATION_CHECKS.md). Prepare one private draft, keep documented effort separate from estimates, match cost periods and eligibility before comparison, and request a concrete written resolution.

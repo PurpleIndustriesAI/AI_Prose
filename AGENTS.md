@@ -24,6 +24,10 @@ Avoid hyphens, em dashes, and en dashes in authored prose and graphics. Rephrase
 
 Separate direct observation from inference. Cite accurate sources for externally verifiable claims when useful or required. Keep material uncertainty visible. A build, test, accepted handoff, or staged artifact does not prove installation or live behavior. Name the exact stage that was verified.
 
+## Partner outreach
+
+Use [the partner outreach guide](docs/PARTNER_OUTREACH.md) to draft one message to a complementary provider. Verify one real point of overlap, name one shared benefit, and ask for one next step. Do not request a customer list or invent a relationship. Keep the exact recipient and draft subject to the applicable review before sending.
+
 ## Formal escalation
 
 Use [the formal escalation pattern](docs/FORMAL_ESCALATION.md) for one private draft grounded in observed facts and supported records. Preserve like for like cost terms and ask for a specific written resolution. Do not infer intent, repeat the same history, or attach or send anything from a draft.
