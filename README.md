@@ -36,7 +36,7 @@ Lead with what is available. Put installer status on its own line.
 ## Writing workflow
 
 1. **Identify the reader and task.** Choose the writing rules for the channel, project, and product. These rules guide presentation. Existing security, approval, and access requirements stay in effect.
-2. **Put the outcome first.** Describe what the reader can use, what changed, or what you found. Give a real limit or pending item its own sentence or line.
+2. **Put the outcome first.** Describe what the reader can use, what changed, or what you found. Give a material limit or pending check its own sentence. Say it once unless it changes another claim.
 3. **Show the evidence.** Distinguish an observed result from an inference. Keep a passing test, a staged artifact, an installation, and a verified live result separate.
 4. **Make it easy to read.** Use plain words and short paragraphs. Add clear headings where they help the reader find an answer. Rephrase avoidable compound punctuation and preserve exact identifiers, links, paths, commands, and quotations.
 5. **Review the delivered format.** Open the relevant links. Check the words that appear in the final chat bubble, document, or graphic.
@@ -52,6 +52,16 @@ Setup instructions and verified model links are available.
 ### Test and deployment status
 
 The candidate passed 12 tests. Deployment is pending.
+
+### Estimate and installer status
+
+The estimate is preliminary. The line items still need reconciliation.
+
+The credit amount remains pending review of the itemized statement.
+
+Installer development is underway. Package tests are pending.
+
+Keep an explicit negative when it changes the meaning. For example: “Do not connect the device until the voltage is confirmed.”
 
 ### Observation and inference
 

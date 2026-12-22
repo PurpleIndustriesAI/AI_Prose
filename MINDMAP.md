@@ -6,12 +6,12 @@
    3. Keep the next step useful
 2. Write naturally
    1. Use ordinary words and line breaks
-   2. Replace unnecessary corrective contrasts with direct facts
+   2. Lead with the verified state and give the next check when useful
    3. Check punctuation in prose and graphics
 3. Preserve evidence
    1. Separate observation and inference
    2. Match claims to the verified stage
-   3. Show important limitations
+   3. State each important limitation once. Keep direct negatives when they change the meaning
 4. Apply Analyze rules in Analyze
    1. Put count and type first
    2. Keep descriptions in chat by default

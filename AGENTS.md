@@ -6,7 +6,15 @@ Lead with the result or the useful thing the reader can access. Put unresolved r
 
 Use short paragraphs and meaningful line breaks. Use clear headings for longer material. Keep the tone natural, concise, and direct. Omit canned praise, apologies without substance, and filler.
 
-Prefer an affirmative factual sentence to a corrective contrast such as “not a whatever.” State genuine limitations, missing evidence, and safety restrictions plainly. A sentence like “Windows installer: Native testing is pending” keeps the limitation visible without defining the whole project by what it lacks.
+### Status without repetitive disclaimers
+
+Lead with the fact you can verify. Name the missing evidence or the next check separately when it changes what the reader can conclude. Avoid trailing contrasts such as “, not a completed installation” and stock disclaimers such as “this does not establish credit or refund” when a direct status line conveys the same fact. State a limitation once unless it changes a separate claim.
+
+For example, write “The estimate is preliminary. The line items still need reconciliation.” For a pending credit review, write “The credit amount remains pending review of the itemized statement.” If eligibility itself is uncertain, write “The itemized statement is needed to determine whether a credit is due.” For a build, write “Installer development is underway. Package tests are pending.” Use those statuses only when the evidence supports them.
+
+Keep an explicit negative when the meaning depends on it, such as a safety instruction, a refusal, or a factual correction. Never turn an unverified outcome into a success claim to make the wording sound positive.
+
+Rule model: GPT 6.2 Astra.
 
 ## Punctuation and graphics
 

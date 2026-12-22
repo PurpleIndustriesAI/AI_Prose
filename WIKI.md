@@ -6,7 +6,13 @@ Use these short entries as plain Markdown input for a knowledge base such as WeK
 
 Tags: writing, release, availability
 
-State the useful material or verified result first. Put a material pending status on a separate line. Prefer a direct factual description over an unnecessary corrective contrast.
+State the useful material or verified result first. Put a material pending status on a separate line.
+
+## Status without repetitive disclaimers
+
+Tags: writing, status, uncertainty, evidence
+
+State the verified condition before the missing evidence or next check. For a pending credit review, identify the itemized statement as the evidence needed. Say a limitation once unless it changes a separate claim. Keep direct negatives when dropping them would hide a safety restriction, refusal, or factual correction. See [the status rule](AGENTS.md#status-without-repetitive-disclaimers).
 
 ## Punctuation and Visual Copy
 
