@@ -56,6 +56,12 @@ Tags: writing, email, partner outreach, permission, plain language
 
 Find a complementary provider who meets customers just before they need your service. Verify one relevant detail, state one shared benefit, and ask one question in [a plain email draft](docs/PARTNER_OUTREACH.md). Never request a customer list. For a complaint, keep the formal escalation workflow.
 
+## Optional controlled technical prose
+
+Tags: writing, controlled English, technical clarity, uncertainty
+
+Choose concise technical English when the task benefits from it. Preserve the ordinary voice when it does not. Keep preconditions, units, exact notation, uncertainty and the existing punctuation rules. A model prompt cannot certify formal standard compliance. See [guide and limits](docs/CONTROLLED_TECHNICAL_PROSE.md).
+
 ## Related Rules
 
 [Agent rules](AGENTS.md) · [Topic index](INDEX.md) · [Mind map](MINDMAP.md) · [Qwen 4 35B guide](QWEN4_IMPLEMENTATION.md)

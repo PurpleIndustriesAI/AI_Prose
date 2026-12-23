@@ -36,4 +36,9 @@
    3. Keep speculative analysis in a separate private review
    4. Reconcile financial amounts and inspect [the full exhibit and links](docs/CLIENT_ADVOCACY_CHECKS.md)
 
+8. [Optional controlled technical prose](docs/CONTROLLED_TECHNICAL_PROSE.md)
+   1. Choose concise technical style when the reader needs it
+   2. Keep evidence, exact notation and material preconditions
+   3. Human review is required for formal standard validation
+
 [Rule details](AGENTS.md) · [Index](INDEX.md)

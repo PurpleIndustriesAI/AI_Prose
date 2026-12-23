@@ -14,6 +14,7 @@ AI Prose provides writing rules for chat replies, release notes, documentation, 
 8. [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 9. [Partner outreach email](docs/PARTNER_OUTREACH.md)
 10. [Client advocacy and strategic alignment](docs/CLIENT_ADVOCACY.md)
+11. [Optional controlled technical prose](docs/CONTROLLED_TECHNICAL_PROSE.md)
 
 ## Quick start
 
@@ -44,6 +45,8 @@ Lead with what is available. Put installer status on its own line.
 3. **Show the evidence.** Distinguish an observed result from an inference. Keep a passing test, a staged artifact, an installation, and a verified live result separate.
 4. **Make it easy to read.** Use plain words and short paragraphs. Add clear headings where they help the reader find an answer. Rephrase avoidable compound punctuation and preserve exact identifiers, links, paths, commands, and quotations.
 5. **Review the delivered format.** Open the relevant links. Check the words that appear in the final chat bubble, document, or graphic.
+
+For a technical explanation or procedure, choose the [optional controlled language pattern](docs/CONTROLLED_TECHNICAL_PROSE.md) when it suits the reader. It does not replace these general writing rules or certify the output.
 
 ## Examples
 

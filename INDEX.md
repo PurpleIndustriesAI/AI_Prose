@@ -11,6 +11,7 @@
 | Client advocacy and strategic alignment | advocacy, disputes, evidence, remedies, exhibits | [Standard](docs/CLIENT_ADVOCACY.md) · [Review checklist](docs/CLIENT_ADVOCACY_CHECKS.md) |
 | Email size rejection | delivery, evidence, recipient status | [Neutral failure fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) |
 | Partner outreach | writing, email, permission, plain language | [Writing guide](docs/PARTNER_OUTREACH.md) |
+| Optional controlled technical prose | clarity, technical English, prompt design | [Writing guide](docs/CONTROLLED_TECHNICAL_PROSE.md) · [Fictional checks](docs/examples/CONTROLLED_TECHNICAL_PROSE_EXAMPLES.json) |
 | Review steps | quality, Qwen 4 35B | [Model guide](QWEN4_IMPLEMENTATION.md) |
 
 [Start](README.md) · [HTML index](INDEX.html) · [Mind map](MINDMAP.md) · [Portable wiki](WIKI.md)

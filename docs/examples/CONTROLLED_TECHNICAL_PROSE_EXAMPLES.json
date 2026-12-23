@@ -1,0 +1,85 @@
+{
+  "author_model": "Astra 6.2",
+  "purpose": "Fictional manual decision fixtures, not standard validation",
+  "examples": [
+    {
+      "id": "status",
+      "source": "The guide is available. A candidate passed eight isolated tests. Installation is pending.",
+      "answer": "The guide is available. Eight isolated tests passed. Installation is pending.",
+      "preserve": [
+        "Eight isolated tests passed.",
+        "Installation is pending."
+      ],
+      "mode": "optional"
+    },
+    {
+      "id": "condition",
+      "source": "Only when the test service is idle may the owner read its fixture receipt. Never restart the service during the check.",
+      "answer": "The owner can read the fixture receipt only when the test service is idle. Do not restart the service during the check.",
+      "preserve": [
+        "only when the test service is idle",
+        "Do not restart"
+      ],
+      "mode": "optional"
+    },
+    {
+      "id": "units",
+      "source": "The fictional file measures 5.25 MB; the 10 MB allowance is an estimate.",
+      "answer": "The file measures 5.25 MB. The 10 MB allowance is an estimate.",
+      "preserve": [
+        "5.25 MB",
+        "10 MB",
+        "estimate"
+      ],
+      "mode": "optional"
+    },
+    {
+      "id": "syntax",
+      "source": "The fictional flag is `--fixture-only` and the identifier is `sample-v1`.",
+      "answer": "Use the exact terms `--fixture-only` and `sample-v1` in the example.",
+      "preserve": [
+        "`--fixture-only`",
+        "`sample-v1`"
+      ],
+      "mode": "optional"
+    },
+    {
+      "id": "unknown",
+      "source": "The visible indicator is green. The cause of the previous interruption remains unknown.",
+      "answer": "The indicator is green. The cause of the previous interruption remains unknown.",
+      "preserve": [
+        "indicator is green",
+        "remains unknown"
+      ],
+      "mode": "optional"
+    },
+    {
+      "id": "quote",
+      "source": "The fictional source says “No access — inspection pending.” The target text must retain this punctuation.",
+      "answer": "The source says “No access — inspection pending.”",
+      "preserve": [
+        "“No access — inspection pending.”"
+      ],
+      "mode": "literal"
+    },
+    {
+      "id": "formal_claim",
+      "source": "A fictional written offer says an adjustment may apply after approval. The entry currently says pending.",
+      "answer": "The written offer says an adjustment may apply after approval. The adjustment remains pending.",
+      "preserve": [
+        "may apply after approval",
+        "remains pending"
+      ],
+      "mode": "retain_advocacy"
+    },
+    {
+      "id": "creative",
+      "source": "The user asked for a warm fictional invitation.",
+      "answer": "Come by when you have a moment. It would be lovely to see you.",
+      "preserve": [
+        "lovely to see you"
+      ],
+      "mode": "ordinary_voice"
+    }
+  ]
+}

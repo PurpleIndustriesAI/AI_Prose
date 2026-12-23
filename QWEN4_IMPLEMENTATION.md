@@ -35,3 +35,7 @@ For a rejected delivery, use the [readback fixture](docs/SMTP_BOUNCE_SIZE_REVIEW
 ## Client advocacy drafts
 
 Use [the client advocacy standard](docs/CLIENT_ADVOCACY.md) and [the fictional review checklist](docs/CLIENT_ADVOCACY_CHECKS.md). Align the outgoing draft to the client’s stated goal and lead with official clickable evidence. Preserve applicable conditions and required disclosures. Put unasked speculative objections in a separate private note, never in a shared source, draft or exhibit. Label each amount as verified, advertised, estimated or requested; reconcile timing and avoid double counting. Inspect whole highlights and rendered links. Use the direct [status rule](AGENTS.md#status-without-repetitive-disclaimers) for uncertainty. Draft for review only.
+
+## Optional controlled technical prose
+
+Use [the controlled technical prose guide](docs/CONTROLLED_TECHNICAL_PROSE.md) only when requested or appropriate to the reader. Keep ordinary voice otherwise. Ask for concise technical English inspired by ASD-STE100, not a compliance certificate. One clear goal, action or idea per sentence where practical. Preserve exact terms, numerical values, required preconditions, explicit prohibitions, remaining uncertainty and the agent punctuation rules. Compare against [fictional examples](docs/examples/CONTROLLED_TECHNICAL_PROSE_EXAMPLES.json). If formal standard compliance is required, use the specific authorized standard edition and a trained reviewer.
