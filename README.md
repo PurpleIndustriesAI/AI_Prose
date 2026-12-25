@@ -93,6 +93,7 @@ Keep the count and description in chat. Use headings for longer reviews. If the 
 5. Are optional dashes and hyphens out of the prose and graphics? Are exact technical strings preserved?
 6. If this is Analyze, is the description inline without the legacy labels?
 7. Do links open, and does the final rendering preserve the structure?
+8. Are authored local clock times formatted as 6 AM or 2:30 PM, with exact quoted and machine timestamps preserved?
 
 For failed email delivery, [check the exact per recipient receipt](docs/SMTP_BOUNCE_SIZE_REVIEW.md) and keep any changed draft for separate approval.
 

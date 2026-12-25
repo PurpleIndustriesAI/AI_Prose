@@ -20,6 +20,12 @@ Tags: writing, punctuation, graphics
 
 Avoid dash punctuation and optional compound hyphens in authored prose and visible graphics. Preserve exact technical syntax and required text. Inspect the rendered result when it differs from the source.
 
+## Human Clock Time Notation
+
+Tags: writing, time, AM, PM, formatting
+
+Use uppercase AM and PM without periods in authored prose and graphics. Separate the marker from the time with one space, as in 6 AM or 2:30 PM. Preserve exact quotations, machine timestamps, timezone context and required input formats. See [time notation](AGENTS.md#time-notation).
+
 ## Evidence and Release Claims
 
 Tags: evidence, uncertainty, deployment

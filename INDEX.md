@@ -5,6 +5,7 @@
 | Public release prose | availability, release, status | [Structure](AGENTS.md#structure) |
 | Status without repetitive disclaimers | status, uncertainty, evidence | [Status without repetitive disclaimers](AGENTS.md#status-without-repetitive-disclaimers) |
 | Dash and hyphen preference | punctuation, graphics, identifiers | [Punctuation and graphics](AGENTS.md#punctuation-and-graphics) |
+| Time notation | time, AM, PM, formatting | [Time notation](AGENTS.md#time-notation) |
 | Confidence and verification | evidence, sources, deployment | [Evidence](AGENTS.md#evidence) |
 | Analyze chat output | analyze, media count, inline description | [Analyze only](AGENTS.md#analyze-only) |
 | Formal escalation | private drafts, itemized remedies, evidence | [Writing pattern](docs/FORMAL_ESCALATION.md) · [Checklist](docs/FORMAL_ESCALATION_CHECKS.md) |

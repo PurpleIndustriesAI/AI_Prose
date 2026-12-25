@@ -20,6 +20,10 @@ Rule model: GPT 6.2 Astra.
 
 Avoid hyphens, em dashes, and en dashes in authored prose and graphics. Rephrase compounds where possible. Preserve exact URLs, identifiers, paths, code, quoted text, and necessary technical syntax. Inspect visible graphic text before delivery.
 
+## Time notation
+
+Use uppercase AM and PM without periods in authored human-facing prose and graphics, with a space after the time: 6 AM, 2:30 PM. Keep timezone labels when they matter. Preserve verbatim quotations, source evidence, machine timestamps and required form syntax. Verify the displayed final copy. Rule authorship: OpenAI assistant, 2026-12-25.
+
 ## Evidence
 
 Separate direct observation from inference. Cite accurate sources for externally verifiable claims when useful or required. Keep material uncertainty visible. A build, test, accepted handoff, or staged artifact does not prove installation or live behavior. Name the exact stage that was verified.

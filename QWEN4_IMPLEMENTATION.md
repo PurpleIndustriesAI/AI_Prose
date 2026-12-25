@@ -14,6 +14,7 @@
 | :--- | :--- |
 | The guide is available and native installer testing is pending | Lead with the guide and give testing status separately |
 | The exact model ID includes a hyphen | Preserve the ID |
+| Fictional prose says 6 a.m. or 2:30 p.m. | Write 6 AM or 2:30 PM; preserve an exact quotation or machine timestamp unchanged |
 | A candidate build passed tests | Report the test result and verify installation separately |
 | An estimate has not been reconciled | The estimate is preliminary. The line items still need reconciliation. |
 | A credit amount depends on a statement review | The credit amount remains pending review of the itemized statement. |

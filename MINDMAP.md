@@ -8,6 +8,7 @@
    1. Use ordinary words and line breaks
    2. Lead with the verified state and give the next check when useful
    3. Check punctuation in prose and graphics
+   4. Write human clock times as 6 AM or 2:30 PM; preserve machine and quoted notation
 3. Preserve evidence
    1. Separate observation and inference
    2. Match claims to the verified stage
